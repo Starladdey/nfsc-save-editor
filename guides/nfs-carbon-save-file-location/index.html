@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NFS Carbon Save File Location on PC (Windows 10 and 11)</title>
+  <meta name="description" content="The NFS Carbon save folder on Windows 10 and 11, how the profile file is named, OneDrive and NFSCO paths, and how to back up a profile with its CD key." />
+  <link rel="canonical" href="https://nfsc.divon.eu/guides/nfs-carbon-save-file-location/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#14141c" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://nfsc.divon.eu/guides/nfs-carbon-save-file-location/" />
+  <meta property="og:title" content="NFS Carbon Save File Location on PC (Windows 10 and 11)" />
+  <meta property="og:description" content="The NFS Carbon save folder on Windows 10 and 11, how the profile file is named, OneDrive and NFSCO paths, and how to back up a profile with its CD key." />
+  <meta property="og:image" content="https://nfsc.divon.eu/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=6ad3183e" />
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch (e) { /* private mode */ }</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","headline":"Where NFS Carbon keeps its save files","name":"Where NFS Carbon keeps its save files","description":"The NFS Carbon save folder on Windows 10 and 11, how the profile file is named, OneDrive and NFSCO paths, and how to back up a profile with its CD key.","url":"https://nfsc.divon.eu/guides/nfs-carbon-save-file-location/","inLanguage":"en","dateModified":"2026-12-08","publisher":{"@type":"Organization","@id":"https://divon.eu/#org","name":"divon.eu","url":"https://divon.eu/"},"about":{"@type":"VideoGame","name":"Need for Speed: Carbon"},"step":[{"@type":"HowToStep","position":1,"text":"Press Win + R."},{"@type":"HowToStep","position":2,"text":"Paste %USERPROFILE%\\Documents\\NFS Carbon and press Enter."},{"@type":"HowToStep","position":3,"text":"Open the folder of your profile. The save is the file inside with the same name as the folder."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Save Editor","item":"https://nfsc.divon.eu/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://nfsc.divon.eu/guides/"},{"@type":"ListItem","position":3,"name":"Save file location","item":"https://nfsc.divon.eu/guides/nfs-carbon-save-file-location/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the NFS Carbon save file have an extension?","acceptedAnswer":{"@type":"Answer","text":"No. It is a single file named after the profile folder, with no extension, 286,764 bytes in size."}},{"@type":"Question","name":"Are NFS Carbon settings stored in the save folder?","acceptedAnswer":{"@type":"Answer","text":"Game settings live in the Windows registry under HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Electronic Arts\\Need for Speed Carbon. The save folder holds your career profile."}}]}]}</script>
+  <script defer src="https://e.divon.eu/s.js"></script>
+</head>
+<body>
+  <header class="page-top">
+    <a class="page-brand" href="/"><span class="brand-badge"><img src="/assets/logo.webp" width="46" height="46" alt="" /></span>NFS Carbon Save Editor</a>
+    <nav aria-label="Site"><a class="pill blue" href="/guides/">Guides</a><a class="btn btn-primary btn-sm" href="/">Open the editor</a></nav>
+  </header>
+  <main class="guide">
+    <p class="crumbs"><a href="/">Save Editor</a> / <a href="/guides/">Guides</a></p>
+    <h1>Where NFS Carbon keeps its save files</h1>
+    <p>Every career profile is a folder under <code>Documents\NFS Carbon</code>. Inside it is one file with the same name as the folder and no extension. That file is your save.</p>
+    <table>
+    <tr><th>Setup</th><th>Path</th></tr>
+    <tr><td>Windows Vista, 7, 8, 10, 11</td><td><code>C:\Users\<em>you</em>\Documents\NFS Carbon\<em>profile</em>\<em>profile</em></code></td></tr>
+    <tr><td>Documents synced by OneDrive</td><td><code>C:\Users\<em>you</em>\OneDrive\Documents\NFS Carbon\<em>profile</em></code></td></tr>
+    <tr><td>Windows XP</td><td><code>C:\Documents and Settings\<em>you</em>\My Documents\NFS Carbon\<em>profile</em></code></td></tr>
+    <tr><td>NFSCO (online mod)</td><td><code>C:\Users\<em>you</em>\Saved Games\NFSCO</code>, as reported by players</td></tr>
+    </table>
+    <h2>Open it in two clicks</h2>
+    <ol>
+    <li>Press <kbd>Win</kbd> + <kbd>R</kbd>.</li>
+    <li>Paste <code>%USERPROFILE%\Documents\NFS Carbon</code> and press Enter.</li>
+    <li>Open your profile folder. If you cannot find it, search the whole drive for <code>NFS Carbon</code>: some Windows setups move Documents.</li>
+    </ol>
+    <h2>How the profile file is named</h2>
+    <p>The folder and the file share one name. In a real save we checked, the profile <em>JhFlow</em> was stored as <code>AJhFlow\AJhFlow</code>, so do not be surprised by a letter in front of your profile name. Keep the folder and file names identical when you copy a save in.</p>
+    <p>A Carbon PC save is always 286,764 bytes. A file of another size in that folder is not the career save.</p>
+    <h2>Back up a profile</h2>
+    <ol>
+    <li>Copy the whole profile folder somewhere safe.</li>
+    <li>PC saves can carry the CD key of the copy that created the career. To restore on a new PC, keep a note of your key too: it is in the registry value <code>ergc</code> under <code>HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Electronic Arts\Electronic Arts\Need for Speed Carbon</code>.</li>
+    </ol>
+    <p>If a copied save does not show up or will not load, read <a href="/guides/nfs-carbon-save-not-loading/">why an NFS Carbon save does not load</a>.</p>
+    <h2>Questions</h2>
+    <h3>Does the NFS Carbon save file have an extension?</h3>
+    <p>No. It is a single file named after the profile folder, with no extension, 286,764 bytes in size.</p>
+    <h3>Are NFS Carbon settings stored in the save folder?</h3>
+    <p>Game settings live in the Windows registry under HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Electronic Arts\Need for Speed Carbon. The save folder holds your career profile.</p>
+    <p><a class="btn btn-primary cta" href="/">Open the save editor</a></p>
+  </main>
+  <footer class="bar page-bar">
+    <p><b>Unofficial fan project.</b> Not affiliated with Electronic Arts. Car pictures: <a href="https://nfs.fandom.com/wiki/Need_for_Speed:_Carbon/Cars">NFS Wiki</a>.</p>
+    <nav class="foot-links" aria-label="Links"><a class="pill divon-pill" href="https://divon.eu/"><svg viewBox="-71.5 -116.5 143 216" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M38.5 -100A16.5 16.5 0 0 1 71.5 -100V83A16.5 16.5 0 0 1 38.5 83V81.915A14 14 0 0 0 20.488 68.502A71.5 71.5 0 1 1 20.488 -68.502A14 14 0 0 0 38.5 -81.915ZM-38.5 0A38.5 38.5 0 1 0 38.5 0A38.5 38.5 0 1 0 -38.5 0Z"/></svg>divon.eu</a></nav>
+  </footer>
+</body>
+</html>

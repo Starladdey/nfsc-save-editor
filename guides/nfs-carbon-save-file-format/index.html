@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NFS Carbon Save File Format: Checksums and Career Table</title>
+  <meta name="description" content="Technical notes on the NFS Carbon PC save: 20CM header, EA CRC-32, Game block MD5, the 512-bit signature, JDLZ career table, unlock hashes and car records." />
+  <link rel="canonical" href="https://nfsc.divon.eu/guides/nfs-carbon-save-file-format/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#14141c" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://nfsc.divon.eu/guides/nfs-carbon-save-file-format/" />
+  <meta property="og:title" content="NFS Carbon Save File Format: Checksums and Career Table" />
+  <meta property="og:description" content="Technical notes on the NFS Carbon PC save: 20CM header, EA CRC-32, Game block MD5, the 512-bit signature, JDLZ career table, unlock hashes and car records." />
+  <meta property="og:image" content="https://nfsc.divon.eu/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=6ad3183e" />
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch (e) { /* private mode */ }</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"The NFS Carbon PC save format","name":"The NFS Carbon PC save format","description":"Technical notes on the NFS Carbon PC save: 20CM header, EA CRC-32, Game block MD5, the 512-bit signature, JDLZ career table, unlock hashes and car records.","url":"https://nfsc.divon.eu/guides/nfs-carbon-save-file-format/","inLanguage":"en","dateModified":"2026-12-08","publisher":{"@type":"Organization","@id":"https://divon.eu/#org","name":"divon.eu","url":"https://divon.eu/"},"about":{"@type":"VideoGame","name":"Need for Speed: Carbon"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Save Editor","item":"https://nfsc.divon.eu/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://nfsc.divon.eu/guides/"},{"@type":"ListItem","position":3,"name":"Save file format","item":"https://nfsc.divon.eu/guides/nfs-carbon-save-file-format/"}]}]}</script>
+  <script defer src="https://e.divon.eu/s.js"></script>
+</head>
+<body>
+  <header class="page-top">
+    <a class="page-brand" href="/"><span class="brand-badge"><img src="/assets/logo.webp" width="46" height="46" alt="" /></span>NFS Carbon Save Editor</a>
+    <nav aria-label="Site"><a class="pill blue" href="/guides/">Guides</a><a class="btn btn-primary btn-sm" href="/">Open the editor</a></nav>
+  </header>
+  <main class="guide">
+    <p class="crumbs"><a href="/">Save Editor</a> / <a href="/guides/">Guides</a></p>
+    <h1>The NFS Carbon PC save format</h1>
+    <p>These are the facts the editor relies on, each checked against real PC saves. The full table with offsets is in the project's <code>SPEC.md</code>.</p>
+    <h2>Header and integrity</h2>
+    <p>A PC save starts with <code>20CM</code> and is always 0x4602C bytes. Three EA CRC-32 values at 0x10, 0x14 and 0x18 cover 0x1C to 0x2C, 0x2C to the end, and the header. The career block starts with the marker <code>Game</code> at 0x7C, and the MD5 of its first 0xFFF0 bytes is stored at 0x6C.</p>
+    <p>At 0x2C sits a 16-byte signature. It is the low 16 bytes of m<sup>d</sup> mod n, where m is four chained MD5 values of everything from 0x3C to the end, read as a 512-bit little-endian number, and d and n are fixed constants. The CD key field at 0x3C is inside the signed area, which is why changing the key needs a new signature.</p>
+    <h2>The career table</h2>
+    <p>Cash, markers, reward cards and unlocks are not at fixed offsets. They live in a text table packed with EA's JDLZ compression into three containers near the end of the file (0x8000 bytes, the rest, then the first 0x8000 bytes). Each line is a numeric label followed by tab-separated values: cash is field 7 of line 2287685084, the unlock list is line 3391526480, the 100 career and 40 online reward-card tasks are in line 2268361667.</p>
+    <p>An unlock entry is the signed bin hash (h = h &times; 33 + c, starting from 0xFFFFFFFF) of a name such as <code>PUT_ENGINE_3_3</code> or <code>camaro</code>. A name appears once it is unlocked.</p>
+    <h2>Cars and garage</h2>
+    <p>200 car records of 0x14 bytes follow the value 0x00023FA4. Each holds the Jenkins lookup2 (VLT) hash of the car's internal name, category bits (garage, pink slip, crew and so on) and its garage slot. Ten garage slots of 0x34 bytes hold strikes, heat as a float, bounty, escapes, busts and eight infraction counters.</p>
+    <h2>Credits</h2>
+    <p>The structure was first documented by TheLastOfLogic's NFS Carbon Save Editor. The hash functions match MaxHwoy's hyperlinked project, and the Collector's Edition names come from NicknineTheEagle's DLC Unlocker. This editor is a separate implementation that verifies every value on real files.</p>
+    <p><a class="btn btn-primary cta" href="/">Open the save editor</a></p>
+  </main>
+  <footer class="bar page-bar">
+    <p><b>Unofficial fan project.</b> Not affiliated with Electronic Arts. Car pictures: <a href="https://nfs.fandom.com/wiki/Need_for_Speed:_Carbon/Cars">NFS Wiki</a>.</p>
+    <nav class="foot-links" aria-label="Links"><a class="pill divon-pill" href="https://divon.eu/"><svg viewBox="-71.5 -116.5 143 216" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M38.5 -100A16.5 16.5 0 0 1 71.5 -100V83A16.5 16.5 0 0 1 38.5 83V81.915A14 14 0 0 0 20.488 68.502A71.5 71.5 0 1 1 20.488 -68.502A14 14 0 0 0 38.5 -81.915ZM-38.5 0A38.5 38.5 0 1 0 38.5 0A38.5 38.5 0 1 0 -38.5 0Z"/></svg>divon.eu</a></nav>
+  </footer>
+</body>
+</html>

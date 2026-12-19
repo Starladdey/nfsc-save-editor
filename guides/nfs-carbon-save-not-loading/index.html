@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NFS Carbon Save Not Loading or Corrupted: How to Fix It</title>
+  <meta name="description" content="Why a copied or downloaded NFS Carbon save is missing or rejected: wrong folder name, CD key in the save, broken checksums, VirtualStore and crash fixes." />
+  <link rel="canonical" href="https://nfsc.divon.eu/guides/nfs-carbon-save-not-loading/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#14141c" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://nfsc.divon.eu/guides/nfs-carbon-save-not-loading/" />
+  <meta property="og:title" content="NFS Carbon Save Not Loading or Corrupted: How to Fix It" />
+  <meta property="og:description" content="Why a copied or downloaded NFS Carbon save is missing or rejected: wrong folder name, CD key in the save, broken checksums, VirtualStore and crash fixes." />
+  <meta property="og:image" content="https://nfsc.divon.eu/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=6ad3183e" />
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch (e) { /* private mode */ }</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"NFS Carbon save will not load: causes and fixes","name":"NFS Carbon save will not load: causes and fixes","description":"Why a copied or downloaded NFS Carbon save is missing or rejected: wrong folder name, CD key in the save, broken checksums, VirtualStore and crash fixes.","url":"https://nfsc.divon.eu/guides/nfs-carbon-save-not-loading/","inLanguage":"en","dateModified":"2026-12-19","publisher":{"@type":"Organization","@id":"https://divon.eu/#org","name":"divon.eu","url":"https://divon.eu/"},"about":{"@type":"VideoGame","name":"Need for Speed: Carbon"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Save Editor","item":"https://nfsc.divon.eu/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://nfsc.divon.eu/guides/"},{"@type":"ListItem","position":3,"name":"Save not loading","item":"https://nfsc.divon.eu/guides/nfs-carbon-save-not-loading/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I use a 100% save downloaded from the internet?","acceptedAnswer":{"@type":"Answer","text":"Yes, if the file is a PC save, sits in a folder with the same name as the file, carries a CD key your game accepts and has intact checksums. The editor checks the last two and can repair them."}},{"@type":"Question","name":"Does the editor need my CD key?","acceptedAnswer":{"@type":"Answer","text":"Only if you want to put your key into a save from another PC. The key stays in the page and is written into the file on your computer."}}]}]}</script>
+  <script defer src="https://e.divon.eu/s.js"></script>
+</head>
+<body>
+  <header class="page-top">
+    <a class="page-brand" href="/"><span class="brand-badge"><img src="/assets/logo.webp" width="46" height="46" alt="" /></span>NFS Carbon Save Editor</a>
+    <nav aria-label="Site"><a class="pill blue" href="/guides/">Guides</a><a class="btn btn-primary btn-sm" href="/">Open the editor</a></nav>
+  </header>
+  <main class="guide">
+    <p class="crumbs"><a href="/">Save Editor</a> / <a href="/guides/">Guides</a></p>
+    <h1>NFS Carbon save will not load: causes and fixes</h1>
+    <p>Carbon is strict about its saves. Go through these in order; the first ones are the most common.</p>
+    <h2>1. The folder or file name does not match</h2>
+    <p>The game looks for <code>Documents\NFS Carbon\<em>name</em>\<em>name</em></code>. A downloaded save often comes as <code>name.zip</code> or gets renamed to <code>name (1)</code> by the browser. Unpack it, then make the folder name and the file name identical. See <a href="/guides/nfs-carbon-save-file-location/">the save location guide</a>.</p>
+    <h2>2. The save carries another copy's CD key</h2>
+    <p>The PC save has a 20-character field for the CD key of the copy that started the career. Players and EA forum replies name this as the main reason a save from another PC is rejected, which is why old "savegame validator" tools exist.</p>
+    <p>Open the save in the <a href="/">editor</a>. It shows whether a key is stored and lets you replace it with your own or remove it. All three real saves we studied had the field blank. We have not yet tested in the game which editions accept a blank key, so if one option fails, try the other.</p>
+    <h2>3. The checksums are broken</h2>
+    <p>A Carbon save is protected by three CRC-32 values, an MD5 of the career block and a 16-byte signature over the rest of the file. Editing a save in a hex editor breaks them. The editor tells you when they are broken and rebuilds all of them when you download.</p>
+    <h2>4. Windows keeps two copies of the registry key</h2>
+    <p>If you started the game as administrator once and normally without, Windows can store a second copy of the game's registry keys under <code>VirtualStore</code>, so the game sees a different CD key depending on how it was started. Always start the game the same way.</p>
+    <h2>5. The game crashes after picking the profile</h2>
+    <p>On current Windows, Carbon can crash while loading a profile. PCGamingWiki lists the crash fix in ThirteenAG's Widescreen Fix and NFSC Extra Options for this.</p>
+    <h2>6. Edition mismatch</h2>
+    <p>Players report trouble moving saves between the Collector's Edition and the standard edition. If the other steps fail, check which edition the save came from.</p>
+    <h2>Questions</h2>
+    <h3>Can I use a 100% save downloaded from the internet?</h3>
+    <p>Yes, if the file is a PC save, sits in a folder with the same name as the file, carries a CD key your game accepts and has intact checksums. The editor checks the last two and can repair them.</p>
+    <h3>Does the editor need my CD key?</h3>
+    <p>Only if you want to put your key into a save from another PC. The key stays in the page and is written into the file on your computer.</p>
+    <p><a class="btn btn-primary cta" href="/">Open the save editor</a></p>
+  </main>
+  <footer class="bar page-bar">
+    <p><b>Unofficial fan project.</b> Not affiliated with Electronic Arts. Car pictures: <a href="https://nfs.fandom.com/wiki/Need_for_Speed:_Carbon/Cars">NFS Wiki</a>.</p>
+    <nav class="foot-links" aria-label="Links"><a class="pill divon-pill" href="https://divon.eu/"><svg viewBox="-71.5 -116.5 143 216" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M38.5 -100A16.5 16.5 0 0 1 71.5 -100V83A16.5 16.5 0 0 1 38.5 83V81.915A14 14 0 0 0 20.488 68.502A71.5 71.5 0 1 1 20.488 -68.502A14 14 0 0 0 38.5 -81.915ZM-38.5 0A38.5 38.5 0 1 0 38.5 0A38.5 38.5 0 1 0 -38.5 0Z"/></svg>divon.eu</a></nav>
+  </footer>
+</body>
+</html>

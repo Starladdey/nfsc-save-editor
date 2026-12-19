@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700">
+  <title>NFS Carbon Save Editor</title>
+  <!-- the C of the main icon without the car: at 16 px the car is only noise -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3a7d"/><stop offset="0.75" stop-color="#04041f"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2506a"/><stop offset="0.5" stop-color="#c40a35"/><stop offset="1" stop-color="#8c0a26"/></linearGradient>
+    <path id="c" d="M230 56H492L546 124L511 269H366L385 192H276L204 504H316L335 422H486L448 570L374 644H100L38 564L144 132Z"/>
+    <clipPath id="in"><use href="#c"/></clipPath>
+  </defs>
+  <rect width="700" height="700" rx="105" fill="url(#sky)"/>
+  <g transform="translate(58 0)">
+    <use href="#c" fill="none" stroke="#000" stroke-width="44"/>
+    <use href="#c" fill="url(#red)" stroke="#fff" stroke-width="60" clip-path="url(#in)"/>
+  </g>
+</svg>
