@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/style.css?v=6ad3183e" />
+  <link rel="stylesheet" href="/css/style.css?v=5035704c" />
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch (e) { /* private mode */ }</script>
   <script type="application/ld+json">
   {
@@ -169,7 +169,8 @@
       </div>
       <div class="brand-links">
         <a class="pill blue" href="https://nfsc.divon.eu/"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" /><path d="M1.8 8h12.4M8 1.8c4 4 4 8.4 0 12.4M8 1.8c-4 4-4 8.4 0 12.4" /></svg>nfsc.divon.eu</a>
-        <a class="pill amber" href="mailto:info@divon.eu?subject=NFS%20Carbon%20save%20editor"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 11.5C4 10.5 3.5 9 3.5 7a4.5 4.5 0 0 1 9 0c0 2-.5 3.5-2 4.5zM6 14.2h4" /></svg>Ideas?</a>
+        <a class="pill violet" href="https://github.com/Starladdey/nfsc-save-editor" target="_blank" rel="noopener" title="Source code on GitHub"><svg class="ico solid" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>GitHub</a>
+        <a class="pill amber" href="mailto:info@divon.eu?subject=NFS%20Carbon%20save%20editor" data-feedback title="Missing a feature or found a bug? Write to the author"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 11.5C4 10.5 3.5 9 3.5 7a4.5 4.5 0 0 1 9 0c0 2-.5 3.5-2 4.5zM6 14.2h4" /></svg>Ideas?</a>
       </div>
     </div>
     <div class="topbar-load"><div class="drop-zone" id="drop" tabindex="0" role="button"><input type="file" id="fileInput" hidden />
@@ -212,16 +213,21 @@
         <ul class="unlock-list" id="unlockList"></ul></section>
       <section class="card"><div class="card-header"><div class="named"><button type="button" class="tip" data-tip="Marks the tasks on the reward cards as done. The game may hand out the prize only after your next event."></button><h2>Reward cards</h2></div></div><div class="card-body" id="rewards"></div></section></div>
       <section class="finish"><div class="named"><button type="button" class="tip" data-tip="Every car, part, rim, paint and vinyl from the list. Story, territories and bosses are not touched."></button><h2>Open the whole shop</h2></div><button type="button" class="btn" id="unlockAll">Unlock everything</button></section>
-    <div class="empty-veil"><span class="up-arrow" aria-hidden="true">&uarr;</span>Drop a save above, or <button type="button" id="demoBtn2">try the demo</button>. New here? <a href="#guide">How to use it</a><a class="veil-sister" href="https://nfsmw.divon.eu/"><i class="brand-badge mw" aria-hidden="true">MW</i><span>Playing NFS Most Wanted? <b>Try our MW save editor</b></span></a></div>
+    <div class="empty-veil"><span class="up-arrow" aria-hidden="true">&uarr;</span>Drop a save above, or <button type="button" id="demoBtn2">try the demo</button>. New here? <a href="#guide">How to use it</a><div class="veil-sisters"><a class="veil-sister" href="https://nfsmw.divon.eu/"><i class="brand-badge mw" aria-hidden="true">MW</i><b>NFSMW save editor</b></a><a class="veil-sister" href="https://nfsu2.divon.eu/"><i class="brand-badge u2" aria-hidden="true">U2</i><b>NFSU2 save editor</b></a></div></div>
   </main>
-  <footer class="bar"><p><b>Unofficial fan project.</b> Not affiliated with Electronic Arts. Car pictures: <a href="https://nfs.fandom.com/wiki/Need_for_Speed:_Carbon/Cars">NFS Wiki</a>.</p>
-    <nav class="foot-links" aria-label="Links"><span class="pill green">Saves stay on your computer</span><a class="pill blue" href="/guides/">Guides</a><a class="pill divon-pill" href="https://divon.eu/"><svg viewBox="-71.5 -116.5 143 216" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M38.5 -100A16.5 16.5 0 0 1 71.5 -100V83A16.5 16.5 0 0 1 38.5 83V81.915A14 14 0 0 0 20.488 68.502A71.5 71.5 0 1 1 20.488 -68.502A14 14 0 0 0 38.5 -81.915ZM-38.5 0A38.5 38.5 0 1 0 38.5 0A38.5 38.5 0 1 0 -38.5 0Z"/></svg>divon.eu</a></nav>
+  <footer class="bar"><p><b>Unofficial fan project.</b> Created by <a href="https://github.com/Starladdey">Starladdey (cybergod_)</a>. Not affiliated with Electronic Arts. Car pictures: <a href="https://nfs.fandom.com/wiki/Need_for_Speed:_Carbon/Cars">NFS Wiki</a>.</p>
+    <nav class="foot-links" aria-label="Links"><span class="pill green">Saves stay on your computer</span><a class="pill blue" href="/guides/">Guides</a><a class="pill amber" href="mailto:info@divon.eu?subject=NFS%20Carbon%20save%20editor" data-feedback>Ideas? Write to me</a><a class="pill divon-pill" href="https://divon.eu/"><svg viewBox="-71.5 -116.5 143 216" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M38.5 -100A16.5 16.5 0 0 1 71.5 -100V83A16.5 16.5 0 0 1 38.5 83V81.915A14 14 0 0 0 20.488 68.502A71.5 71.5 0 1 1 20.488 -68.502A14 14 0 0 0 38.5 -81.915ZM-38.5 0A38.5 38.5 0 1 0 38.5 0A38.5 38.5 0 1 0 -38.5 0Z"/></svg>divon.eu</a></nav>
     <a class="pill blue bar-help" href="#guide">How to use and FAQ</a></footer>
   </div>
   <dialog class="picker" id="carDialog"><div class="picker-head"><h2>Add a car</h2><button type="button" class="btn btn-secondary btn-sm" data-close>Close</button></div>
     <div class="picker-tools"><input type="search" id="carSearch" placeholder="Search: Corvette, R8, Skyline..." aria-label="Search cars" /><div class="chips" id="carFilter"></div><p class="note">Your cars stay. Add one or two, then check them in the game before adding more.</p></div><div class="picker-list cars" id="carList"></div></dialog>
   <dialog class="picker" id="pickDialog"><div class="picker-head"><h2 id="pickTitle">Pick cars</h2><div class="row-btns"><button type="button" class="btn btn-ghost btn-sm" data-close>Cancel</button><button type="button" class="btn btn-primary btn-sm" id="pickApply">Unlock selected</button></div></div><div class="picker-tools"></div><div class="picker-list cars" id="pickList"></div></dialog>
   <dialog class="ask" id="saveDialog"><form method="dialog"><h2>Ready to download</h2><div id="saveChanges" class="save-changes"></div><div class="save-files"><p id="saveWhere"></p></div><div class="ask-btns"><button type="button" class="btn btn-ghost" data-close>Cancel</button><button type="button" class="btn btn-primary" id="saveGo">Download</button></div></form></dialog>
+  <dialog class="ask" id="feedbackDialog" aria-labelledby="feedbackTitle"><form id="feedbackForm" novalidate><h2 id="feedbackTitle">Ideas? Found a bug?</h2><p>Tell me what is missing or what broke. Any language is fine. Your save is not attached.</p>
+    <label class="field"><span>Message</span><textarea id="feedbackText" rows="6" maxlength="3000"></textarea></label>
+    <label class="field"><span>Where to reply (optional)</span><input type="text" id="feedbackContact" maxlength="200" autocomplete="off" placeholder="Email, Discord, Telegram..." /></label>
+    <input type="text" id="feedbackHp" class="fb-extra" tabindex="-1" autocomplete="off" aria-hidden="true" /><p class="note" id="feedbackStatus" role="status"></p>
+    <div class="ask-btns"><button type="button" class="btn btn-ghost" id="feedbackCancel">Cancel</button><button type="submit" class="btn btn-primary" id="feedbackSend">Send</button></div></form></dialog>
   <div class="toast" id="toast" role="status"></div>
   <section class="about"><div class="intro"><h2>Edit your Carbon career in the browser</h2><p>A free save editor for the PC version of Need for Speed: Carbon. There is nothing to install, and your save never leaves your computer.</p>
       <dl><div><dt>Career garage</dt><dd>Add cars next to the ones you have, up to ten in total.</dd></div><div><dt>Cash and name</dt><dd>Any amount up to $999,999,999, and a new profile name.</dd></div><div><dt>Whole shop</dt><dd>Cars, performance, kits, rims, paint, Autosculpt and vinyls.</dd></div><div><dt>Police record</dt><dd>Heat, impound strikes, bounty and infractions of every car.</dd></div><div><dt>Reward cards</dt><dd>Career and online card tasks marked as done.</dd></div><div><dt>Safe to load</dt><dd>Checksums and the signature are rebuilt the way the game does it.</dd></div></dl></div>
@@ -247,7 +253,12 @@
       <div class="qa"><h3>A downloaded 100% save does not load. What now?</h3><p>Open it here. The editor repairs broken checksums and can put your own CD key into the save. <a href="/guides/nfs-carbon-save-not-loading/">The full fix</a>.</p></div>
       <div class="qa"><h3>Does the editor change my story?</h3><p>No. Territories, bosses and races stay as they are.</p></div>
     </div>
+    <h2>Save editors for other NFS games</h2>
+    <div class="sisters">
+      <a class="tile" href="https://nfsmw.divon.eu/"><i class="brand-badge mw" aria-hidden="true">MW</i><span><b>NFS Most Wanted (2005)</b><small>Cars, money, bounty, Junkman parts and the Blacklist.</small></span></a>
+      <a class="tile" href="https://nfsu2.divon.eu/"><i class="brand-badge u2" aria-hidden="true">U2</i><span><b>NFS Underground 2</b><small>Cash, garage slots, unique cars and 100% career.</small></span></a>
+    </div>
   </section>
-  <script defer src="/js/app.js?v=38b431e6"></script>
+  <script defer src="/js/app.js?v=011974ee"></script>
 </body>
 </html>
