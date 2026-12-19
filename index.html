@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/style.css?v=5035704c" />
+  <link rel="stylesheet" href="/css/style.css?v=9c705aa1" />
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch (e) { /* private mode */ }</script>
   <script type="application/ld+json">
   {
@@ -213,7 +213,11 @@
         <ul class="unlock-list" id="unlockList"></ul></section>
       <section class="card"><div class="card-header"><div class="named"><button type="button" class="tip" data-tip="Marks the tasks on the reward cards as done. The game may hand out the prize only after your next event."></button><h2>Reward cards</h2></div></div><div class="card-body" id="rewards"></div></section></div>
       <section class="finish"><div class="named"><button type="button" class="tip" data-tip="Every car, part, rim, paint and vinyl from the list. Story, territories and bosses are not touched."></button><h2>Open the whole shop</h2></div><button type="button" class="btn" id="unlockAll">Unlock everything</button></section>
-    <div class="empty-veil"><span class="up-arrow" aria-hidden="true">&uarr;</span>Drop a save above, or <button type="button" id="demoBtn2">try the demo</button>. New here? <a href="#guide">How to use it</a><div class="veil-sisters"><a class="veil-sister" href="https://nfsmw.divon.eu/"><i class="brand-badge mw" aria-hidden="true">MW</i><b>NFSMW save editor</b></a><a class="veil-sister" href="https://nfsu2.divon.eu/"><i class="brand-badge u2" aria-hidden="true">U2</i><b>NFSU2 save editor</b></a></div></div>
+    <section class="empty-veil" aria-labelledby="startTitle"><h2 id="startTitle">Open your Carbon save</h2>
+      <p>Drop the file anywhere on this page. It is in <b>Documents\NFS Carbon</b>, inside your profile folder.</p>
+      <div class="veil-btns"><button type="button" class="btn btn-primary" id="pickFile">Choose a file</button><button type="button" class="btn btn-amber-outline" id="demoBtn2">Try the demo</button></div>
+      <a class="veil-help" href="#guide">New here? How to use it</a>
+      <div class="veil-sisters"><span>Other editors</span><a class="veil-sister" href="https://nfsmw.divon.eu/"><i class="brand-badge mw" aria-hidden="true">MW</i><b>Most Wanted</b></a><a class="veil-sister" href="https://nfsu2.divon.eu/"><i class="brand-badge u2" aria-hidden="true">U2</i><b>Underground 2</b></a></div></section>
   </main>
   <footer class="bar"><p><b>Unofficial fan project.</b> Created by <a href="https://github.com/Starladdey">Starladdey (cybergod_)</a>. Not affiliated with Electronic Arts. Car pictures: <a href="https://nfs.fandom.com/wiki/Need_for_Speed:_Carbon/Cars">NFS Wiki</a>.</p>
     <nav class="foot-links" aria-label="Links"><span class="pill green">Saves stay on your computer</span><a class="pill blue" href="/guides/">Guides</a><a class="pill amber" href="mailto:info@divon.eu?subject=NFS%20Carbon%20save%20editor" data-feedback>Ideas? Write to me</a><a class="pill divon-pill" href="https://divon.eu/"><svg viewBox="-71.5 -116.5 143 216" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M38.5 -100A16.5 16.5 0 0 1 71.5 -100V83A16.5 16.5 0 0 1 38.5 83V81.915A14 14 0 0 0 20.488 68.502A71.5 71.5 0 1 1 20.488 -68.502A14 14 0 0 0 38.5 -81.915ZM-38.5 0A38.5 38.5 0 1 0 38.5 0A38.5 38.5 0 1 0 -38.5 0Z"/></svg>divon.eu</a></nav>
@@ -259,6 +263,6 @@
       <a class="tile" href="https://nfsu2.divon.eu/"><i class="brand-badge u2" aria-hidden="true">U2</i><span><b>NFS Underground 2</b><small>Cash, garage slots, unique cars and 100% career.</small></span></a>
     </div>
   </section>
-  <script defer src="/js/app.js?v=011974ee"></script>
+  <script defer src="/js/app.js?v=a12bfe1e"></script>
 </body>
 </html>
